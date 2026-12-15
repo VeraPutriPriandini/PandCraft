@@ -1,59 +1,86 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# PandCraft – Website E-Commerce
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+PandCraft merupakan website e-commerce yang dikembangkan untuk mendukung kegiatan penjualan produk kerajinan tangan secara online. Website ini dirancang untuk memudahkan pembeli dalam melihat katalog produk, melakukan pemesanan, memilih metode pembayaran, serta memantau status pesanan.
+Selain itu, PandCraft menyediakan fasilitas pengelolaan produk, pesanan, pembayaran, dan aktivitas penjualan bagi Admin dan Owner berdasarkan hak akses masing-masing.
 
-## About Laravel
+## Fitur Website:
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+### 1. Pembeli
+- Registrasi dan login akun.
+- Melihat katalog dan detail produk.
+- Mencari produk.
+- Melakukan checkout dan pemesanan.
+- Memilih metode pembayaran COD dan Transfer.
+- Melihat status dan riwayat pesanan.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### 2. Admin
+- Login dan logout.
+- Mengakses dashboard admin.
+- Melihat dan mengelola pesanan.
+- Melihat detail transaksi.
+- Memperbarui status pesanan.
+- Mengelola status pembayaran.
+- Melihat grafik penjualan.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### 3. Owner
+- Login dan logout.
+- Mengakses dashboard owner.
+- Menambahkan produk.
+- Mengubah informasi produk.
+- Menghapus produk.
+- Mengatur harga dan stok produk.
+- Memantau pesanan dan pembayaran.
+- Melihat riwayat penjualan.
 
-## Learning Laravel
+## Implementasi Keamanan Sistem
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+PandCraft memperhatikan aspek keamanan sistem informasi melalui beberapa mekanisme berikut:
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- **Authentication:** Verifikasi identitas pengguna melalui proses registrasi dan login serta password hashing.
+- **Authorization:** Pembatasan hak akses berdasarkan tiga role, yaitu Pembeli, Admin, dan Owner menggunakan middleware.
+- **Input Validation:** Validasi data yang dimasukkan pengguna sebelum diproses oleh sistem.
+- **Session Management:** Pengelolaan session, regenerasi session setelah login, dan penghapusan session ketika logout.
+- **File Upload Security:** Validasi MIME type dan isi file, pembatasan ukuran gambar maksimal 5 MB, serta penggunaan nama file acak.
+- **Error Handling:** Penanganan halaman kesalahan 403, 404, 419, dan 500.
 
-## Laravel Sponsors
+## Teknologi yang Digunakan
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+| Teknologi | Kegunaan |
+|---|---|
+| Laravel | Framework Backend |
+| PHP | Bahasa Pemrograman Backend |
+| MySQL | Sistem Basis Data |
+| HTML | Struktur Halaman Website |
+| CSS | Pengaturan Tampilan |
+| JavaScript | Interaksi Website |
+| Tailwind CSS | Framework CSS |
+| XAMPP | Lingkungan Server Lokal |
+| GitHub | Version Control dan Repository |
 
-### Premium Partners
+## Jenis Pengguna
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+PandCraft memiliki tiga jenis pengguna dengan hak akses yang berbeda:
+1. **Pembeli**, pengguna yang melakukan aktivitas pembelian produk.
+2. **Admin**, pengguna yang bertanggung jawab terhadap pengelolaan operasional pesanan dan pembayaran.
+3. **Owner**, pengguna yang bertanggung jawab terhadap pengelolaan produk dan pemantauan aktivitas penjualan.
 
-## Contributing
+## Tujuan Pengembangan
+Pengembangan website PandCraft bertujuan untuk menyediakan platform penjualan produk kerajinan tangan secara online dengan proses pengelolaan produk dan transaksi yang lebih terstruktur, serta menerapkan mekanisme keamanan untuk melindungi data dan membatasi akses pengguna sesuai kewenangannya.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Informasi Proyek
 
-## Code of Conduct
+**Nama Proyek:** PandCraft – Website E-Commerce
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+**Mata Kuliah:** Keamanan Sistem Informasi
 
-## Security Vulnerabilities
+**Program Studi:** Sistem Informasi
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+**Fakultas:** Ilmu Komputer
 
-## License
+**Universitas:** Universitas Pembangunan Nasional "Veteran" Jawa Timur
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+**Tahun:** 2026
+
+---
+
+*PandCraft – Website E-Commerce untuk Mendukung Penjualan Produk Kerajinan Tangan.* 🌿
